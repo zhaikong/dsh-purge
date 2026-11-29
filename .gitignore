@@ -34,3 +34,4 @@ default-prompt-inject.md
 *.asar.bak
 
 market-dist/
+config.bat

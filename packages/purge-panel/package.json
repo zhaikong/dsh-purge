@@ -1,7 +1,7 @@
 {
   "name": "dsh-purge-panel",
   "version": "1.1.2",
-  "description": "Purge 界面：独立右侧入口与原生风格设置页，官方 Purge 可单独更新。",
+  "description": "Purge \u754c\u9762\uff1a\u72ec\u7acb\u53f3\u4fa7\u5165\u53e3\u4e0e\u539f\u751f\u98ce\u683c\u8bbe\u7f6e\u9875\uff0c\u5b98\u65b9 Purge \u53ef\u5355\u72ec\u66f4\u65b0\u3002",
   "type": "module",
   "main": "index.js",
   "exports": {
@@ -37,7 +37,7 @@
     "@deepseek-ai/cordis": "^4.0.1"
   },
   "scripts": {
-    "build": "node scripts/build.mjs",
+    "build": "node init && node scripts/build.mjs",
     "check:build": "node scripts/build.mjs --check",
     "format:check": "prettier --check \"src/**/*.{js,css}\" \"scripts/*.mjs\" \"test/*.{cjs,mjs}\"",
     "test": "npm run check:build && node --check client.js && node test/check.cjs && node test/requests.cjs && node test/rewind.mjs && node test/session-context.mjs && node test/api.mjs && node --test test/maintenance.test.cjs test/restart.test.cjs test/welcome.test.cjs test/layout-notice.test.cjs test/apply-result.test.cjs test/status.test.cjs",
